@@ -1,0 +1,25 @@
+<nav class="navbar">
+  <div class="container">
+    <div class="navbar-brand">
+      <a routerLink="/" class="logo">
+        <img src="assets/images/logo.jpeg" alt="Vanguard Logistics" class="logo-image">
+      </a>
+    </div>
+
+    <div class="navbar-menu" [class.active]="isMenuOpen">
+      <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" (click)="closeMenu()">Home</a>
+      <a routerLink="/services" routerLinkActive="active" (click)="closeMenu()">Services</a>
+      <a routerLink="/contact" routerLinkActive="active" (click)="closeMenu()">Contact</a>
+      <a routerLink="/team-calendar" routerLinkActive="active" (click)="closeMenu()">Team Calendar</a>
+      <a routerLink="/about" routerLinkActive="active" (click)="closeMenu()">About Us</a>
+      <a routerLink="/careers" routerLinkActive="active" (click)="closeMenu()">Careers</a>
+      <a routerLink="/login" routerLinkActive="active" (click)="closeMenu()" class="login-btn">Login</a>
+    </div>
+
+    <div class="navbar-toggle" (click)="toggleMenu()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </div>
+</nav>

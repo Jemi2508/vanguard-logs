@@ -1,0 +1,50 @@
+<section class="about-section section">
+  <div class="container">
+    <div class="about-content grid grid-2">
+      <div class="about-text">
+        <h2>About Vanguard Logistics</h2>
+        <p class="lead">
+          For over 25 years, Vanguard Logistics has been at the forefront of global supply chain innovation, 
+          delivering exceptional logistics solutions that drive business success.
+        </p>
+        <p>
+          Our commitment to excellence, cutting-edge technology, and personalized service has made us a 
+          trusted partner for businesses worldwide. We specialize in creating seamless logistics experiences 
+          that optimize costs, reduce transit times, and enhance supply chain visibility.
+        </p>
+        <p>
+          With a global network spanning 150+ countries and a team of industry experts, we provide 
+          comprehensive solutions including ocean freight, air freight, customs clearance, warehousing, 
+          and end-to-end supply chain management.
+        </p>
+        <div class="about-features">
+          <div class="feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Global Network Coverage</span>
+          </div>
+          <div class="feature">
+            <i class="fas fa-check-circle"></i>
+            <span>24/7 Customer Support</span>
+          </div>
+          <div class="feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Real-time Tracking</span>
+          </div>
+          <div class="feature">
+            <i class="fas fa-check-circle"></i>
+            <span>Custom Solutions</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="about-stats">
+        <div class="stats-grid">
+          <div class="stat-item" *ngFor="let stat of stats">
+            <div class="stat-number">{{ stat.number }}</div>
+            <div class="stat-label">{{ stat.label }}</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

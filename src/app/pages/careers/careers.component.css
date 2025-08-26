@@ -1,0 +1,260 @@
+.careers-page {
+  background-color: var(--gray-100);
+  padding-top: 120px;
+}
+
+.page-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.page-header h1 {
+  margin-bottom: 1rem;
+}
+
+.page-header p {
+  font-size: 1.2rem;
+  color: var(--gray-600);
+}
+
+.careers-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4rem;
+}
+
+.careers-intro {
+  padding: 3rem;
+}
+
+.intro-content {
+  align-items: center;
+  gap: 3rem;
+}
+
+.intro-text h2 {
+  color: var(--primary-blue);
+  margin-bottom: 1.5rem;
+}
+
+.intro-text .lead {
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--primary-blue);
+  margin-bottom: 2rem;
+}
+
+.benefits-list {
+  list-style: none;
+  padding: 0;
+}
+
+.benefits-list li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+  color: var(--gray-600);
+}
+
+.benefits-list i {
+  color: var(--accent-orange);
+  font-size: 1.1rem;
+}
+
+.intro-image .image-placeholder {
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+  padding: 3rem;
+  border-radius: 12px;
+  text-align: center;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.intro-image .image-placeholder i {
+  font-size: 4rem;
+  margin-bottom: 1rem;
+  color: var(--accent-orange);
+}
+
+.intro-image .image-placeholder p {
+  font-size: 1.2rem;
+  font-weight: 500;
+}
+
+.job-listings {
+  margin-top: 2rem;
+}
+
+.section-title {
+  text-align: center;
+  margin-bottom: 3rem;
+  color: var(--primary-blue);
+}
+
+.jobs-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.job-card {
+  padding: 2rem;
+  transition: transform 0.3s ease;
+}
+
+.job-card:hover {
+  transform: translateY(-3px);
+}
+
+.job-header {
+  margin-bottom: 1.5rem;
+}
+
+.job-header h3 {
+  color: var(--primary-blue);
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.job-meta {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.job-department,
+.job-location,
+.job-type {
+  background-color: var(--light-blue);
+  color: var(--primary-blue);
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.job-type {
+  background-color: var(--light-orange);
+  color: var(--accent-orange);
+}
+
+.job-description {
+  margin-bottom: 1.5rem;
+}
+
+.job-description p {
+  color: var(--gray-600);
+  line-height: 1.6;
+}
+
+.job-requirements {
+  margin-bottom: 2rem;
+}
+
+.job-requirements h4 {
+  color: var(--dark-blue);
+  margin-bottom: 1rem;
+}
+
+.job-requirements ul {
+  list-style: none;
+  padding: 0;
+}
+
+.job-requirements li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--gray-600);
+  padding-left: 1rem;
+  position: relative;
+}
+
+.job-requirements li::before {
+  content: '•';
+  color: var(--accent-orange);
+  font-weight: bold;
+  position: absolute;
+  left: 0;
+}
+
+.job-actions {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.careers-cta {
+  text-align: center;
+  padding: 3rem;
+  background: linear-gradient(135deg, var(--primary-blue), var(--dark-blue));
+  color: var(--white);
+}
+
+.cta-content h2 {
+  color: var(--white);
+  margin-bottom: 1rem;
+}
+
+.cta-content p {
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .careers-page {
+    padding-top: 100px;
+  }
+  
+  .careers-intro {
+    padding: 2rem;
+  }
+  
+  .intro-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  
+  .intro-image .image-placeholder {
+    height: 200px;
+    padding: 2rem;
+  }
+  
+  .intro-image .image-placeholder i {
+    font-size: 3rem;
+  }
+  
+  .job-meta {
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  
+  .job-actions {
+    flex-direction: column;
+  }
+  
+  .careers-cta {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .careers-intro {
+    padding: 1.5rem;
+  }
+  
+  .job-card {
+    padding: 1.5rem;
+  }
+  
+  .careers-cta {
+    padding: 1.5rem;
+  }
+}

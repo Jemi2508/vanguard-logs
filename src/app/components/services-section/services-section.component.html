@@ -1,0 +1,21 @@
+<section id="services" class="services-section section">
+  <div class="container">
+    <div class="section-title">
+      <h2>Our Services</h2>
+      <p>Comprehensive logistics solutions tailored to your business needs</p>
+    </div>
+    
+    <div class="services-grid grid grid-3">
+      <div class="service-card card" *ngFor="let service of services">
+        <div class="service-icon" [style.background-color]="service.color">
+          <i [class]="service.icon"></i>
+        </div>
+        <h3>{{ service.title }}</h3>
+        <p>{{ service.description }}</p>
+        <a href="#" class="service-link">
+          Learn More <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>

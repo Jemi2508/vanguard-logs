@@ -1,0 +1,76 @@
+<section class="careers-page section">
+  <div class="container">
+    <div class="page-header">
+      <h1>Join Our Team</h1>
+      <p>Build your career with a global logistics leader</p>
+    </div>
+    
+    <div class="careers-content">
+      <div class="careers-intro card">
+        <div class="intro-content grid grid-2">
+          <div class="intro-text">
+            <h2>Why Work at Vanguard?</h2>
+            <p class="lead">
+              Join a team that's shaping the future of global logistics with innovation, 
+              technology, and unwavering commitment to excellence.
+            </p>
+            <ul class="benefits-list">
+              <li><i class="fas fa-check"></i> Competitive salary and benefits</li>
+              <li><i class="fas fa-check"></i> Professional development opportunities</li>
+              <li><i class="fas fa-check"></i> Global work environment</li>
+              <li><i class="fas fa-check"></i> Cutting-edge technology</li>
+              <li><i class="fas fa-check"></i> Work-life balance</li>
+              <li><i class="fas fa-check"></i> Health and wellness programs</li>
+            </ul>
+          </div>
+          <div class="intro-image">
+            <div class="image-placeholder">
+              <i class="fas fa-users"></i>
+              <p>Join Our Growing Team</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="job-listings">
+        <h2 class="section-title">Open Positions</h2>
+        <div class="jobs-grid">
+          <div class="job-card card" *ngFor="let job of jobPositions">
+            <div class="job-header">
+              <h3>{{ job.title }}</h3>
+              <div class="job-meta">
+                <span class="job-department">{{ job.department }}</span>
+                <span class="job-location">{{ job.location }}</span>
+                <span class="job-type">{{ job.type }}</span>
+              </div>
+            </div>
+            
+            <div class="job-description">
+              <p>{{ job.description }}</p>
+            </div>
+            
+            <div class="job-requirements">
+              <h4>Requirements:</h4>
+              <ul>
+                <li *ngFor="let requirement of job.requirements">{{ requirement }}</li>
+              </ul>
+            </div>
+            
+            <div class="job-actions">
+              <a routerLink="/contact" class="btn btn-primary">Apply Now</a>
+              <a href="#" class="btn btn-outline">Learn More</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <div class="careers-cta card">
+        <div class="cta-content">
+          <h2>Don't See the Right Fit?</h2>
+          <p>We're always looking for talented individuals to join our team. Send us your resume and we'll keep you in mind for future opportunities.</p>
+          <a routerLink="/contact" class="btn btn-secondary">Submit Resume</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
